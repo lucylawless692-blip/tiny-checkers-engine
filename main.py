@@ -45,7 +45,7 @@ def E(B):
     m-=KV
     for j,y in NB[i]:
      if not B[j]:o-=1
- s+=3*o
+ s+=4*o
  if t<24:s+=m*(24-t)//24
  return s
 def D(B,i,p,pa,ca,o):
@@ -130,7 +130,7 @@ def S(B,s,d,al,be,nc,pl):
  if d>0:T[k]=(d,bs,2 if bs<=a0 else 1 if bs>=be else 0,bv)
  return bs
 def C(B,s,nc,pl):
- RP[0]=pl;BD[0]=13000 if pl<80 else 8000 if pl<160 else 4500
+ RP[0]=pl;BD[0]=15000 if pl<80 else 9000 if pl<160 else 4500
  v=G(B,s)
  if len(v)==1:return v[0]
  N[0]=0;bs=v[0];d=1
